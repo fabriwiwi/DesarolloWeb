@@ -1,0 +1,58 @@
+<!doctype html>
+<html>
+<head>
+	<meta charset="UTF-8">
+	<title>Ubicación - Hola  Fest</title>
+	<!-- ENLACE A HOJA DE ESTILOS CSS -->
+	<link rel="stylesheet" href="styles.css">
+	<!-- RESPONSVE WEB DESIGN -->
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<!-- ENLACE A ICONOS EN FONT AWESOME 4 -->
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+<body>
+	<header>
+		<div class="topnav" id="myTopnav">
+			<a href="index.html"><img src="images/logoholafest-removebg-preview.png"></a>
+			<a href="index.html">Inicio</a>
+			<a href="">Sobre el evento</a>
+			<a href="">Actividades</a>
+			<a href=""><button class="main_top">Botón</button></a>
+			<a href="javascript:void(0);" class="icon" onclick="myFunction()"><i class="fa fa-bars"></i></a>
+		</div>
+	</header>
+	<main>
+		<aside>
+			<h6 class="title-categorias">Categorías</h6>
+			<a href="agenda.html" class="enlace_side_menu">Agenda</a>
+			<a href="food.html" class="enlace_side_menu">Food</a>
+			<a href="ubicacion.html" class="enlace_side_menu">Ubicación</a>
+			<a href="contacto.html" class="enlace_side_menu">Contactanos</a>
+			
+		</aside>
+
+		<section class="container-05">
+			<h1 class="titulo02" id = "ancla01"> Ubicación</h1>
+			<p>
+				¡El Hola Fest llega a Jesús María! Vive la fiesta, la música y el sabor en el Parque Próceres de la Independencia.
+			</p>
+			<img href="" class="img-links"><img src="images/ubi.png"><img>
+		</section>
+	</main>
+	<footer>
+		<p class="footer_text">Copyright. Todos los derechos reservados. 2025.</p>
+	</footer>
+	<!-- JavaScript MENU HAMBURGUESA -->
+	<script>
+		/* Toggle between adding and removing the "responsive" class to topnav when the user clicks on the icon */
+		function myFunction() {
+			var x = document.getElementById("myTopnav");
+			if (x.className === "topnav") {
+				x.className += " responsive";
+			} else {
+				x.className = "topnav";
+			}
+		}
+	</script>
+</body>
+</html>

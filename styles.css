@@ -1,0 +1,348 @@
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+	scroll-behavior: smooth;
+}
+html {
+	scroll-padding-top: 150px;
+}
+body {
+	margin: 0;
+	padding: 0;
+}
+:root {
+	font-size: 18px;
+	--black: #1e1e20;
+	--white: #fff;
+	--grey: #aef1f3;
+	--grey-clear: #d6d6d6;
+	--dark-blue: #bcc7f7;
+}
+
+
+
+/* == ESTRUCTURA == */
+header {
+	width: 100%;
+	height: auto;
+	margin: 0 auto;
+	padding: 0 2%;
+	background: var(--black);
+	position: sticky;
+	top: 0;
+	z-index: 100;
+	text-align: center;
+}
+.logo{
+	height: 70px;
+	width: auto;
+}
+.logo-container{
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	padding: 10px 0;
+}
+
+
+main {
+	width: 100%;
+	height: auto;
+	margin: 0 auto;
+	background: var(--grey);
+	display: flex;
+	flex-direction: row;
+}
+section {
+	width: 100%;
+	padding: 2%;
+	background: var(--grey-clear);
+	display: flex;
+	flex-direction: column;
+	gap: 18px;
+}
+aside {
+	width: 18%;
+}
+main div {
+	width: 82%;
+}
+footer {
+	width: 100%;
+	height: auto;
+	overflow: hidden;
+	margin: 0 auto;
+	padding: 1.5% 2%;
+	background: var(--dark-blue);
+}
+/* == MÓDULOS FLEXBOX == */
+.modulo_main {
+	width: 100%;
+	height: auto;
+	padding: 0;
+	display: flex;
+	flex-direction: row;
+	flex-wrap: wrap;
+	justify-content: center;
+	gap: 18px;
+}
+.modulo_main div {
+	width: 32%;
+	height: auto;
+	padding: 2%;
+	background: var(--grey);
+}
+/* == TIPOGRAFÍAS ==  */
+h1 {
+	font-size: 3em;
+}
+h2 {
+	font-size: 2.5em;
+}
+h3 {
+	font-size: 2.2em;
+}
+h4 {
+	font-size: 1.8em;
+}
+h5 {
+	font-size: 1.4em;
+}
+h6 {
+	font-size: 1.2em;
+}
+p {
+	font-size: 1em;
+}
+.lead_text {
+	font-size: 1.4em;
+}
+.little_text{
+	font-size: 0.8em;
+	color: #000;
+}
+.footer_text {
+	font-size: 0.8em;
+	color: #fff;
+	margin-bottom: 0;
+}
+/* == ENLACES == */
+a.main_link {
+	color: darkcyan;
+	text-decoration: underline;
+	text-underline-offset: 4px;
+}
+a.main_link:hover {
+	color: #e56700;
+}
+/* == BOTONES == */
+.main_btn {
+	background: blue;
+	color: white;
+	padding: 8px 20px;
+	text-decoration: none;
+	text-align: center;
+	width: 34%;
+}
+.main_btn:hover {
+	background: black;
+	color: white;
+	cursor: pointer;
+}
+.main_top {
+	background: #2d2d2d;
+	color: var(--white);
+	border: 1px solid var(--grey);
+	padding: 8px 80px;
+	text-decoration: none;
+	text-align: center;
+	font-size: 1rem;
+}
+.main_top:hover {
+	background: rgb(255, 255, 255);
+	color: var(--black);
+	cursor: pointer;
+}
+/* == SIDE MENU == */
+.title-categorias {
+	padding: 20px 30px;
+	border-bottom: 1px solid #2d2d2d;
+	margin-bottom: 0;
+}
+a.enlace_side_menu:link, a.enlace_side_menu:visited {
+	width: auto;
+	font-weight: bold;
+	font-size: 0.9rem;
+	color: #191919;
+	text-decoration: none;
+	padding: 20px 40px;
+	display: block;
+	border-bottom: 1px solid #2d2d2d;
+}
+a.enlace_side_menu:hover, a.enlace_side_menu:active {
+	color: #fff;
+	background-color: #000;
+}
+/* == LINK IMAGES == */
+.boton-imagen {
+	filter: grayscale(100%);
+	margin-bottom: 15px;
+}
+.boton-imagen:hover {
+	filter: brightness(120%);
+}
+/* == MENU HAMBURGUESA == */
+/* Añade un color de fondo negro a la navegación superior */
+.topnav {
+	overflow: hidden;
+	width: 100%;
+	padding: 10px 20px;
+	display: flex;
+	flex-direction: row;
+	justify-content: space-between;
+	align-items: center;
+}
+/* Dar estilo a los enlaces dentro de la barra de navegación */
+.topnav a {
+  	float: left;
+  	display: block;
+  	color: #cfcedb;
+	font-weight: 700;
+  	text-align: center;
+  	text-decoration: none;
+  	font-size: 1.2rem;
+}
+/* Cambiar el color de los enlaces al pasar el cursor */
+.topnav a:hover {
+  color: blue;
+}
+/* Agregar una clase activa para resaltar la página actual */
+.topnav a.active {
+  color: white;
+}
+/* Ocultar el enlace que debería abrir y cerrar la navegación superior en pantallas pequeñas */
+.topnav .icon {
+  display: none;
+}
+
+.container-05 {
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* centra horizontalmente */
+  text-align: center;
+  padding: 20px;
+}
+
+.container-05 img {
+  width: 80%;
+  max-width: 550px;
+  height: auto;
+  border-radius: 10px;
+}
+
+
+
+
+
+
+
+
+
+/* Cuando la pantalla tenga menos de 600 píxeles de ancho, oculte todos los enlaces excepto el primero ("Home"). Mostrar el enlace que contiene la función para abrir y cerrar la barra de navegación superior. (.icon) */
+@media screen and (max-width: 768px) {
+  .topnav a:not(:first-child) {
+		display: none;
+	}
+  .topnav a.icon {
+    	float: right;
+    	display: block;
+		margin-top: 10px;
+  }
+}
+/* La clase "responsive" se añade al menú superior con JavaScript cuando el usuario hace clic en el icono. Esta clase optimiza el aspecto del menú superior en pantallas pequeñas (muestra los enlaces verticalmente en lugar de horizontalmente). */
+@media screen and (max-width: 768px) {
+	.topnav {
+		width: 100%;
+		display: block;
+		padding: 0;
+	}
+	.topnav a {
+		padding: 14px 16px;
+	}
+  	.topnav.responsive {
+		position: relative;
+	}
+  	.topnav.responsive a.icon {
+    	position: absolute;
+    	right: 0;
+    	top: 0;
+  	}
+  	.topnav.responsive a {
+    	float: none;
+    	display: block;
+    	text-align: left;
+  	}
+}
+
+/* == MEDIA QUERIES - TABLET == */
+@media screen and (max-width: 768px) {
+	header, nav, main, .boton-imagen, .top_menu, .enlace_top_menu, footer {
+		width: 100%;
+		padding: 0;
+	}
+	.top_menu, footer {
+		padding: 2% 0;
+	}
+	aside {
+		width: 26%;
+	}
+	.modulo_main div {
+		width: 48%;
+	}
+	.footer_text {
+		text-align: center;
+	}
+	.main_top {
+		padding: 8px 40px;
+
+		text-align: center;
+	}
+}
+/* == MEDIA QUERIES - SMARTPHONE == */
+@media screen and (max-width: 600px) {
+	header, nav, main, .boton-imagen, .top_menu, .enlace_top_menu, aside {
+		width: 100%;
+	}
+	.top_menu, a.enlace_top_menu, aside, a.enlace_side_menu, main {
+		display: block;
+	}
+	section, footer {
+		width: 100%;
+		padding: 5%;
+	}
+	a.enlace_top_menu, a.enlace_side_menu {
+		margin: 0;
+		padding: 10px;
+	}
+	.top_menu {
+		padding: 0;
+	}
+	main div {
+		width: 100%;
+	}
+	.modulo_main {
+		width: 100%;
+		flex-direction: column;
+		align-content: center;
+	}
+	.modulo_main div {
+		width: 100%;
+	}
+	.footer_text {
+		text-align: center;
+	}
+	.main_btn {
+		width: 100%;
+	}
+}
